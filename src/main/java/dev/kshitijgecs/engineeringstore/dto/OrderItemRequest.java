@@ -1,7 +1,6 @@
 package dev.kshitijgecs.engineeringstore.dto;
 
 import jakarta.validation.constraints.Min;
-import jakarta.validation.constraints.NegativeOrZero;
 import jakarta.validation.constraints.NotNull;
 import lombok.*;
 

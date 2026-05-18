@@ -1,6 +1,5 @@
 package dev.kshitijgecs.engineeringstore.dto;
 
-import dev.kshitijgecs.engineeringstore.entities.OrderItem;
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
