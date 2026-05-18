@@ -50,7 +50,8 @@ public class Product {
     public void prePersist() {
         this.createdAt = LocalDateTime.now();
     }
-    // Todo relations
+
+
     @OneToMany(mappedBy = "product")
     private List<OrderItem> orderItems;
 }
